@@ -19,4 +19,4 @@ The embedded probe reports timezone, hashes, NTP state, remote Go and tzdata ver
 
 Strict mode returns 2 for unreachable/incompatible hosts, 3 for warnings or incomplete consistency checks, otherwise 0. Non-strict mode reports findings without a failure status. JSON retains raw probe fields and command logs; protect reports as infrastructure inventory.
 
-Tests: `go test -race ./...`. Tested locally with Go 1.23.2 in module-off mode. Remote SSH not tested. Watch mode, baseline comparison, chrony-specific telemetry and adaptive dashboard are not implemented.
+Tests: `go test -race ./...`. 
